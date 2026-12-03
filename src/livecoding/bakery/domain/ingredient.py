@@ -6,7 +6,8 @@ from livecoding.bakery.domain.bakery_entity import BakeryEntity
 class UnitOfMeasurement(Enum):
     GRAM = 1,
     MILLILITRE = 2,
-    SPOONFUL = 3
+    SPOONFUL = 3,
+    UNIT = 4
 
 
 # An object of type Ingredient is also a BakeryEntity!
