@@ -18,7 +18,7 @@ class Recipe(BakeryEntity):
         return self._instructions
 
     def __str__(self):
-        result = f"Recipe - {super().__str__()} with ingredients:\n"
+        result = f"Recipe - {super().__str__()} with ingredient amounts:\n"
         for ingr in self.ingredients:
-            result += f"\tid {ingr.ingredient.id}, name {ingr.ingredient.name},quantity - {ingr.quantity} ({ingr.ingredient.unit.name}) \n"
+            result += f"\t{ingr.__str__()}\n"
         return result

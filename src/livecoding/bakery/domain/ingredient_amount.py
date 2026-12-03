@@ -15,7 +15,7 @@ class IngredientAmount:
         return self._quantity
 
     def __str__(self):
-        return f"<({self.ingredient.id},{self.ingredient.name}),{self.quantity}>"
+        return f"<({self.ingredient.id},{self.ingredient.name}), use {self.quantity} {self.ingredient.unit.name}>"
 
     def __repr__(self):
         return str(self)

@@ -26,7 +26,6 @@ class Ingredient(BakeryEntity):
         return super().__str__() + f" unit=({self.unit})"
 
 
-flour = Ingredient(100, "Flour 750", UnitOfMeasurement.GRAM)
 
-print(flour.id, flour.name, flour.unit)
-print(flour)
+
+
